@@ -2,18 +2,15 @@ top=top
 
 # 系统时钟与复位：由 main.cpp 的 C++ 变量驱动，不绑定物理引脚
 
-# 按钮
-BTNC BTNC
-BTNU BTNU
-BTNL BTNL
-BTNR BTNR
-BTND BTND
+# 按钮：第一列必须与 top.v 端口名大小写完全一致（本工程是小写 btnc）
+# top.v 只定义了 btnc，其余按键不要写进约束，否则 auto_bind 找不到端口
+btnc BTNC
 
-# 开关 SW[15:0]（SW15=模式选择：0=静态图片，1=弹性碰撞）
-SW (SW15, SW14, SW13, SW12, SW11, SW10, SW9, SW8, SW7, SW6, SW5, SW4, SW3, SW2, SW1, SW0)
+# 开关（第一列小写 sw；第二列是 NVBoard 物理开关名，保持大写）
+sw (SW15, SW14, SW13, SW12, SW11, SW10, SW9, SW8, SW7, SW6, SW5, SW4, SW3, SW2, SW1, SW0)
 
-# LED 输出 LD[15:0]
-LD (LD15, LD14, LD13, LD12, LD11, LD10, LD9, LD8, LD7, LD6, LD5, LD4, LD3, LD2, LD1, LD0)
+# LED（第一列小写 ld；第二列是 NVBoard 物理 LED 名，保持大写）
+ld (LD15, LD14, LD13, LD12, LD11, LD10, LD9, LD8, LD7, LD6, LD5, LD4, LD3, LD2, LD1, LD0)
 
 # VGA（窗口左下角显示）
 VGA_VSYNC VGA_VSYNC
