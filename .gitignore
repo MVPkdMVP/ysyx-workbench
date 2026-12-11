@@ -17,3 +17,7 @@
 !/NJU_lab2/*
 NJU_lab1/build/
 NJU_lab2/build/
+!/NJU_lab6/**
+!/NJU_lab7/**
+NJU_lab6/build/
+NJU_lab7/build/
